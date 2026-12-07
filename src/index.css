@@ -1,3 +1,4 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
 /* Feuille de style de départ : le projet évalue React, pas le CSS.
    Tu peux l'utiliser telle quelle, la modifier, ou demander à une IA de réécrire tout le CSS
    et de placer les classes (className) dans ton JSX : c'est la seule aide complète autorisée. */
@@ -32,3 +33,57 @@ body {
 .etat-erreur { color: var(--erreur); border: 1px solid var(--erreur); border-radius: 6px; padding: .75rem; }
 .message-erreur { color: var(--erreur); font-size: .9rem; margin: -.5rem 0 .75rem; }
 .discret { color: var(--discret); font-size: .9rem; }
+.barre-nav img {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+.barre-nav a:first-child {
+  margin-right: auto;
+}
+.barre-nav {
+  border-bottom: 4px solid #f26b0f;
+}
+.barre-nav .discret {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem 0.75rem;
+}
+/* Navigation : survol des liens */
+.barre-nav a {
+  transition: color 0.15s;
+}
+.barre-nav a:hover {
+  color: var(--accent);
+}
+
+/* Cartes : léger relief au survol */
+.carte {
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+.carte:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Grille : espace au-dessus */
+.grille {
+  margin-top: 1rem;
+}
+
+/* Boutons */
+.bouton {
+  transition: opacity 0.15s;
+}
+.bouton:hover {
+  opacity: 0.9;
+}
+.bouton.secondaire:hover {
+  background: #f1f5f4;
+}
+
+/* Champs de formulaire : focus visible */
+.champ:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
